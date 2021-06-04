@@ -42,8 +42,12 @@ units mm, top orthographic view, ("import image as plane" addon is no longer nec
 * fill the middle ring (f) now we have a bowl
 
 # fine tune the geometry
+* make the geometry more visible: change the material: create a new material, set Metallic to 1.000 and Roughness to 0.12
 * make sure that the normals are correct: in edit mode Mesh Normals recalculate outside ( Alt n )
 * move and smooth vertices
+* got to object mode ( tab )
+
+# calculate the cam paths
 
 
 
