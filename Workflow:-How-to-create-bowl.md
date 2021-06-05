@@ -27,7 +27,8 @@ units mm, top orthographic view, ("import image as plane" addon is no longer nec
 * change the pivot center to 3D cursor (3D cursor should still be at origin)
 * scale the image plane to make the marker fitting to the circle. Make the fine tuning with shift key to slow down your mouse movement 
 
-# create geometry
+# create geometry 
+## define shape
 * add a simple Mesh plane and go in edit mode ( A m p tab )
 * deselect all ( Alt a )
 * switch to vertex select mode 
@@ -35,9 +36,14 @@ units mm, top orthographic view, ("import image as plane" addon is no longer nec
 * add the subdivision surface modifier with Levels Viewport = 4
 * select one vertex and extract ( e ) a lot of times until the shape is drawn. The shape should be only a rough estimation of the border, because the  subdivision modifier make a smooth curve. You can switch the visibility of the poly line on and off in the modifier
 * make as less vertex/extrudes as possible. You can reduce also later some vertex by selecting and remove with dissolve vertices. Adjust the other vertices with selecting and moving ( g )
+## Alternative 1: 2.5D
+we are more or less ready
+* switch back to object mode and convert the mesh to a curve
+* move down the mesh in z direction as depth you want to mill 
+## Alternative 2: 3D
 * now select all, extrude and scale down ( a e s )
 * change to side view (numpad 1) and move the edge loop down (g z )
-* extrude again and scale and move down
+* extrude again and scale and move down nearly to the end depth of the bowl
 * extrude again and scale and move down a little bit
 * fill the middle ring (f) now we have a bowl
 
@@ -48,7 +54,13 @@ units mm, top orthographic view, ("import image as plane" addon is no longer nec
 * got to object mode ( tab )
 
 # calculate the cam paths
-
+* select and hide the picture ( h )
+* change back the viewport shading to Solid 
+* change the Renderer to Cam
+## Alternative 1: 2.5D
+* select the curve and make your pocket milling (first rough cut than fine cut)
+## Alternative 2: 3D
+* select the surface and use parallel strategy
 
 
 
